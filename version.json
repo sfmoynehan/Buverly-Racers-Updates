@@ -1,5 +1,5 @@
 {
- "version": 5,
- "list": "06c04a77696d3489c5a8aeaa69fe7cb13a73c606291498d57a99d090fbd5d078",
- "notes": "five new minigames: play them on your own, in co-op or online, with teams"
+ "version": 6,
+ "list": "8aa57a27b60dea29efc8a3712fc9e6d17298b54c446e851213de04a01ae55983",
+ "notes": "controllers work properly: PS5, PS4, Xbox, Switch and USB pads, in menus, races and split screen"
 }
