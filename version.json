@@ -1,5 +1,5 @@
 {
- "version": 22,
- "list": "b08d73d996e72750597e54790a62ff2c1897d2075eb985fa1636fd8bcd1e1460",
- "notes": "Online lag fixes, new party menu, Last Slice online, Skint casino, Grub's Up and bug fixes. Everyone needs this version to play together."
+ "version": 23,
+ "list": "bde35f61667b1c3e00bc975aa9bad8e79dcd9ad0ed6fda0ace78b02775e75f67",
+ "notes": "Racers' arms and bodies move smoothly in races and in the menu dance. Last Slice: no presents in the first round, two in the second and four in the third, and the hint no longer covers a name. The menu opens without a stutter."
 }
