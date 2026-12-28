@@ -1,5 +1,5 @@
 {
- "version": 33,
- "list": "ba0ecdc4a6cbf34a57da9d927d8534639847ef7fcfab02b849ef4f0f700f5bc4",
- "notes": "Lost Property adds new monsters, multi-level districts, weather and scanning. Skint adds shark endings and sofa seating. Shared settings, proximity chat and on-foot emotes have expanded across games. Update together for online play."
+ "version": 34,
+ "list": "e75a41676907d9108f744daf8afe1493039e6b1e42a30fa7048e13554d460411",
+ "notes": "Lost Property adds modular rooms, detailed district interiors, improved flashlight lighting, natural crouch poses, clearer shop prices and 200 pounds for new crews. Settings now save more reliably, proximity chat recovers from dropouts, and menu music and gunshots are quieter. Update together for online play."
 }
