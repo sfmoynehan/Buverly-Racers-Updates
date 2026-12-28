@@ -1,5 +1,5 @@
 {
- "version": 34,
- "list": "e75a41676907d9108f744daf8afe1493039e6b1e42a30fa7048e13554d460411",
- "notes": "Lost Property adds modular rooms, detailed district interiors, improved flashlight lighting, natural crouch poses, clearer shop prices and 200 pounds for new crews. Settings now save more reliably, proximity chat recovers from dropouts, and menu music and gunshots are quieter. Update together for online play."
+ "version": 35,
+ "list": "674a0e6bb0e8d41ae7f09bf57cb3bb6e3a109b3ef14548dccb278941ade1f57d",
+ "notes": "Lost Property adds the Shadow Stalker and Apparition, vent hunts, redesigned exteriors, storm effects and four usable caravan seats. Returning crews get starter funds. Mimic playback now matches phrases across listeners and Steam player voice levels persist. Update together for online play."
 }
