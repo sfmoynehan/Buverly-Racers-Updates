@@ -1,5 +1,5 @@
 {
- "version": 49,
- "list": "1e22e654614ae1d15cec886c83cb92e6980fa81579fcb3e9a43e297890c0b946",
- "notes": "Lost Property - revised melee swings and two-handed grips, steadier player movement, darker HDRP nights, wet surfaces, detailed district buildings, woodland, terrain and quarry rocks."
+ "version": 50,
+ "list": "4d1447ce07609c68d868d12c59335c7d3e02df322862016ee2fcbc5ad045f97f",
+ "notes": "Restores automatic updates for Windows HDRP releases. Includes the version 49 Lost Property improvements."
 }
