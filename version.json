@@ -1,5 +1,5 @@
 {
- "version": 43,
- "list": "d9e019cccdab7bf02ab7dfeaf2090a55329536e816151c06960b43bdc70f3547",
- "notes": "Lost Property adds campaign saves, two-person loot, revives, enemy spectating and tougher quotas. Explore new terrain with revised enemies, driving and weather audio. Everyone needs version 43 for multiplayer."
+ "version": 44,
+ "list": "14217ef63ef60fc58884a88771c8fbf5b77974f705e8b1d29e8718ac55d0a747",
+ "notes": "Lost Property: wider torch beams, 15 m proximity chat, improved wall filtering, and scans that no longer reveal enemies. Fixes for multiplayer hauling, saves, spectating, driving and enemies."
 }
