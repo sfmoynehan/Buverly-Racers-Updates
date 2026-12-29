@@ -1,5 +1,5 @@
 {
- "version": 45,
- "list": "4706880a8c99e69c4f38ec1382cded425b85a1b4c6648572dca96b753c26332d",
- "notes": "Bonkers Party HDRP: new lighting and cel shading across all 14 modes, coastal water, weather, reflections and camera fixes. Bad Apple has new interiors, lighting, animation and clearer rules. This is a large graphics update."
+ "version": 46,
+ "list": "3f586aa5e345e46510a3a268562987d3cdb19c2ff03e8c88a2c20e48e2654578",
+ "notes": "HDRP: smoother Lost Property multiplayer walking and sprinting, more detailed first-person body animation, speech-driven mouths for players and Mimics, reduced shine and cel shading across all 14 modes."
 }
