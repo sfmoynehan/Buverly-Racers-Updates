@@ -1,5 +1,5 @@
 {
- "version": 39,
- "list": "a8fc40b6d9b7c45b0cd1fe7ec7bf71a2f2e81bf86e79046211bf2e852121d863",
- "notes": "Hard Cover joins Bonkers Party with team elimination, free-for-all, six arenas and a practice range. Choose an arena and loadout, learn the AK spray, deploy cover and heal. Fully crouched ADS halves recoil. Includes the latest Bad Apple and Pile-Up updates. Update together for online play."
+ "version": 40,
+ "list": "3c676a382e962f6f990b020ad6a8fd0f84d67fb7d702465ace3616a429d7e54d",
+ "notes": "Hard Cover no longer plays the main menu music during matches, rematches or practice. Menu music returns on exit."
 }
