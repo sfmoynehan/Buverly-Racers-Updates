@@ -1,5 +1,5 @@
 {
- "version": 54,
- "list": "50afaf596286ab569042abaddd916b60cd4a916301fcdbb8e9f959e0ec6eb5bd",
- "notes": "Restyled menus and garage, Skint movement and player tags, Breakwater Bay, FSR 3.1 and DLSS, plus Lost Property voice cleanup, smarter Mimics, Little Lemon Larry, shared tablet, first-person arms, lighting, rain, doors and wider torches. Everyone needs v54 for online play."
+ "version": 55,
+ "list": "2ca8cd3a882a23724b7629a946432abb637be5d9bbf7761aefe4683b7104781c",
+ "notes": "Lost Property: host-funded DeepSeek for Mimics and Little Larry. Guests can choose Accept host AI in the pause menu. New Larry personality, adaptive voice cleanup, eight more caravan radio tracks and personal tablet volume. New main menu lounge music."
 }
