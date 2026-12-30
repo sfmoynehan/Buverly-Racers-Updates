@@ -1,5 +1,5 @@
 {
- "version": 52,
- "list": "1f5ce00be0d41372e3a85a7e26f7cf4f530b59f808870c5ec5414e6fbd19eef7",
- "notes": "Bad Apple: a killer who joined someone else\u0027s game can move again after a kill, plus two small fixes"
+ "version": 53,
+ "list": "40b8fef5c1aa35211efd9ca99b3841b151011b5a904269e9e1b7440db071dfce",
+ "notes": "Online games are for real players only, clipping fixed on all Wallflowers maps, a weaker Copycat, and no particles from its noises"
 }
