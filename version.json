@@ -1,5 +1,5 @@
 {
- "version": 56,
- "list": "b951232e22ce0da13164a7deee903d826285d5b1c4682fe24ae372a67239bdff",
- "notes": "Lost Property: press L with a free hand to pick up Little Larry. Say Larry to interrupt him and ask a question. Clearer speech and direct replies. With Cover crew, nearby friends can say Larry to join the same conversation using their in-game names. Six new close-up scares, including survivable attacks. Everyone needs version 56 for multiplayer."
+ "version": 57,
+ "list": "2465cc3ce9e83e1727a244327d6ce0c729bae3a54d8a51a03a807a7d0e222457",
+ "notes": "Lost Property: any teammate can press L with a free hand to carry Little Larry. He follows his last carrier. Say Larry, stay in the caravan, go outside or come with us. Clearer speech and better guest replies. Cover Crew and Host AI default on unless disabled. Host pays for DeepSeek. Shared AI sends text and game context to the host and DeepSeek. Turn it off in Esc. Choose Share browser with crew on the tablet. Fixed the printer, palm contact and loud dust storm burst. Everyone needs v57 for multiplayer."
 }
